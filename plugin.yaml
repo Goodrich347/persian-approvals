@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Hassan Tavangar
+
+name: persian-approvals
+label: Persian Approvals
+version: "1.1.0"
+manifest_version: 2
+api_version: 1
+description: "Persian approval cards for Hermes Desktop: Persian labels on approval buttons and dialogs (rest of the UI unchanged), Persian text in the card shown in the chat font with per-line RTL, commands stay monospace"
+author: Hassan Tavangar
+license: MIT
+homepage: https://github.com/Goodrich347/persian-approvals
+tags: [desktop, persian, rtl, approvals, i18n]
+requires_hermes: ">=0.21.3"
+category: desktop
+tier: community
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
